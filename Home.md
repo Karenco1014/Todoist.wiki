@@ -13,27 +13,29 @@
 
    https://docs.google.com/spreadsheets/d/13sWo17T4egh45TleLWx7xEnSQ42JVHSUlFFOkEeyTTM/edit#gid=0
 
-   1. Successful login 
-   2. Unsuccessful login 
-   3. Create a new task 
-   4. Create a new project 
+   *  Successful login 
+   *  Unsuccessful login 
+   *  Create a new task 
+   *  Create a new project 
 
 ## **Backend challenge**
 
 * **Create a collection with Postman and Newman**
 
+    https://github.com/Karenco1014/Todoist.git
+
     Projects:
-    1. Get all projects
-    2. Create a new project
-    3. Update a project
-    4. Delete a project
+    * Get all projects
+    * Create a new project
+    * Update a project
+    * Delete a project
 
     Tasks:
-    1. Get active tasks
-    2. Create a new task
-    3. Get an active task
-    4. Update a task
-    5. Delete a task
+    * Get active tasks
+    * Create a new task
+    * Get an active task
+    * Update a task
+    * Delete a task
 
 
 
